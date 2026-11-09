@@ -1,7 +1,7 @@
 {
   "source": "https://github.com/hongji33/artclass",
-  "sourceCommit": "7029b446a371e8db9932060c33d8f93a77f3bc1a",
+  "sourceCommit": "fe64b50cbdef812d1de05fd16b216ff0239215b4",
   "sourceBranch": "main",
-  "synchronizedAt": "2026-11-02T02:48:40.427Z",
+  "synchronizedAt": "2026-11-09T02:39:16.660Z",
   "note": "원본의 .github/workflows는 보안상 복제하지 않습니다."
 }
