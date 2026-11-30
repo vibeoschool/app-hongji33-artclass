@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "regions": [
   "서울",
   "경기·인천",
@@ -9,17 +9,8 @@
   "광주·전라",
   "강원·제주"
  ],
- "count": 38,
+ "count": 35,
  "items": [
-  {
-   "title": "2026 성북구립미술관 기획전시《집: 두 조각가를 잇다》",
-   "place": "성북구립 최만린미술관",
-   "period": "2026.04.02 ~ 2026.11.28",
-   "region": "서울",
-   "realm": "전시",
-   "url": "",
-   "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202604/7848ebc75bc649b68102741c8c12a459.png"
-  },
   {
    "title": "2026년 K-뮤지엄 지역 순회 전시 및 투어 지원사업 &lt;이음-확장&gt;",
    "place": "숙명여자대학교 정영양자수박물관",
@@ -138,15 +129,6 @@
    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202606/7eb1fa55aba44f849880d79043fffbcd.jpg"
   },
   {
-   "title": "2026 양평군립미술관 신진작가전 - 뉴 앙데팡당: Hit the Spot",
-   "place": "양평군립미술관",
-   "period": "2026.06.28 ~ 2026.11.29",
-   "region": "경기·인천",
-   "realm": "전시",
-   "url": "",
-   "img": "http://www.culture.go.kr/upload/rdf/26/06/rdf_2026062921215762664.jpg"
-  },
-  {
    "title": "MMCA 해외 명작 : 수련과 샹들리에",
    "place": "국립현대미술관 과천관",
    "period": "2025.10.02 ~ 2027.01.03",
@@ -172,6 +154,15 @@
    "realm": "전시",
    "url": "",
    "img": "http://www.culture.go.kr/upload/rdf/25/09/show_2025091611132321211.jpg"
+  },
+  {
+   "title": "신평의 나이테",
+   "place": "고양시예술창작공간 새들",
+   "period": "2026.07.10 ~ 2026.11.30",
+   "region": "경기·인천",
+   "realm": "전시",
+   "url": "",
+   "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202608/589f1a00d0094da6b0c16dd2efa7ad17.jpg"
   },
   {
    "title": "오~감각미술관",
@@ -201,6 +192,15 @@
    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202602/aa3635af7dad4cc3b4fac2820f853df3.png"
   },
   {
+   "title": "2026 미디어아트 프로젝트 &quot;줄리안 오피&quot;",
+   "place": "울산시립미술관",
+   "period": "2026.07.02 ~ 2027.02.28",
+   "region": "부산·경남",
+   "realm": "전시",
+   "url": "",
+   "img": "http://www.culture.go.kr/upload/rdf/26/10/rdf_2026100821174201809.jpg"
+  },
+  {
    "title": "2026년 기획전시 &lt;호랑이 담배 피던 시절&gt;",
    "place": "사상생활사박물관",
    "period": "2026.06.23 ~ 2027.01.31",
@@ -208,24 +208,6 @@
    "realm": "전시",
    "url": "",
    "img": "http://www.culture.go.kr/upload/rdf/26/06/rdf_2026062921215853684.jpg"
-  },
-  {
-   "title": "2026년 홍티아트센터 입주작가 &sum;Mmm(이음)전 - Serendipity: 우연이 의미가 되는 순간",
-   "place": "홍티아트센터",
-   "period": "2026.04.29 ~ 2026.11.25",
-   "region": "부산·경남",
-   "realm": "전시",
-   "url": "",
-   "img": "http://www.culture.go.kr/upload/rdf/26/11/rdf_2026111721171890804.jpg"
-  },
-  {
-   "title": "클레이아크김해미술관 개관 20주년 특별기획전 &lt;주름과 덧댐&gt;",
-   "place": "클레이아크 김해미술관",
-   "period": "2026.04.17 ~ 2026.11.29",
-   "region": "부산·경남",
-   "realm": "전시",
-   "url": "",
-   "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202604/fd27b8691ec945a6bd0cdad83e649781.jpg"
   },
   {
    "title": "'Invisible Actors'",
@@ -246,15 +228,6 @@
    "img": "http://www.culture.go.kr/upload/rdf/25/12/rdf_2025120321264951150.jpg"
   },
   {
-   "title": "대구미술관 교육형 전시 《고양이도 임금을 볼 수 있다》",
-   "place": "대구미술관",
-   "period": "2026.05.01 ~ 2026.11.29",
-   "region": "대구·경북",
-   "realm": "전시",
-   "url": "",
-   "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202607/2bd49226409547d3a1e0d109066173d8.png"
-  },
-  {
    "title": "왕영미 개인전 《Sunflower Codes》",
    "place": "루나아틀리에",
    "period": "2026.07.01 ~ 2026.12.31",
@@ -271,15 +244,6 @@
    "realm": "전시",
    "url": "",
    "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202601/e2a43c3526364478bfef1005b53b7bba.jpg"
-  },
-  {
-   "title": "[지역 공립박물관 순회전시] 국보순회전, 우리 동네에서 만나는 보물",
-   "place": "진천종박물관",
-   "period": "2026.05.19 ~ 2026.11.29",
-   "region": "대전·충청",
-   "realm": "전시",
-   "url": "",
-   "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202606/2d142f5b47b9406abf5e6a25695210f1.png"
   },
   {
    "title": "개방 수장고 개편",
@@ -316,6 +280,15 @@
    "realm": "전시",
    "url": "",
    "img": "http://www.culture.go.kr/upload/rdf/25/07/rdf_2025072421292200942.jpg"
+  },
+  {
+   "title": "GOOD MORNING MR. PAIK &amp; JUNG - 정기용 컬렉션: 백남준, 존 케이지, 요제프 보이스가 그린 우정의 지도",
+   "place": "전남미술관",
+   "period": "2026.04.04 ~ 2027.02.28",
+   "region": "광주·전라",
+   "realm": "전시",
+   "url": "",
+   "img": "http://www.culture.go.kr/upload/ucms/oneCltInfo/2026/202604/ac4ef602031d4a01aee42d6f11c53928.jpg"
   },
   {
    "title": "모던시대 선비의 안목이 머문 자리 - 일상과 예술의 균형",
